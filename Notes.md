@@ -12,6 +12,6 @@ If not working:
 -> Make sure your computer and the pi are on the same Wi-Fi network
 -> 
 
-Cloning repository: 
+# Cloning repository: 
 `git clone git@github.com:jillianmalherbe/strawberry-plant-lysimeter-capstone.git`
 Find above address by clicking Code -> SSH -> copy address
