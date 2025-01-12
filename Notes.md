@@ -1,4 +1,4 @@
-# Accessing Raspberry Pi 5 (given by Vince) 
+# Accessing Raspberry Pi 5 
 
 Username: pig
 
