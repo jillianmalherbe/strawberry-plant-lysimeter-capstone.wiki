@@ -15,16 +15,25 @@ If not working:
 ## Desktop Version
 Cables needed: micro USB to HDMI cable from pi to monitor, keyboard & mouse (USB A in pi), power cable (USB C in pi).
 
-1. Click terminal button to open terminal window (pig@pig for Vince's pi, pig@raspberrypi for Teles' pi)
-2. `ls` to see available directories/files available in the rot directory
-3. Navigate to strawberry-plant-lysimeter-capstone using command `cd strawberry-plant-lysimeter-capstone`
-4. Click _raspberry icon -> Programming -> Geany_ to write/edit code
-5. Inside Geany, File -> Save As, navigate to directory and name/save as desired. This creates a LOCAL version of the code you've just written but hasn't been pushed to GitHub yet
-6. `python filename.py` to run in terminal
+1. Click terminal button to open terminal window (pig@pig for Vince's pi, pig@raspberrypi for Teles' pi).
+2. `ls` to see available directories/files available in the rot directory.
+3. Navigate to strawberry-plant-lysimeter-capstone using command `cd strawberry-plant-lysimeter-capstone`.
+4. Click _raspberry icon -> Programming -> Geany_ to write/edit code.
+5. Inside Geany, File -> Save As, navigate to directory and name/save as desired. This creates a LOCAL version of the code you've just written but hasn't been pushed to GitHub yet.
+6. Paper plane button to run in Geany, `python filename.py` to run in terminal.
 
 # GitHub Basics
 ## Pushing
+1. Show local/untracked files using `git status` (everything in red is local).
+2. Add file to staging area using `git add filename.py`. Check by using `git status` again - files in staging area will be green. Reminder: file is not committed yet!!
+3. Can add more file to staging area by repeating step 2. Files will all be committed at the same time. 
+4. Commit file using `git commit -sv`. This will open a new window. First line is used to write your commit message (what has been changed in the code). Plus indicated new code, minus indicates removed code. Instructions on the bottom of the window! 
+5. Press CRTL+X and select Yes to save changes. Hit Enter.
+6. `git status` should display message "your branch is ahead of 'origin/main' by 1 commit. (use "git push" to publish your local commits)." 
+7. `git push` to push. `git status` will display message "Your branch is up to date with origin/main.". All done! 
 
+## Pulling 
+1. `git pull` will pull all changes others have made. 
 
 ## Cloning Repository
 `git clone git@github.com:jillianmalherbe/strawberry-plant-lysimeter-capstone.git`
