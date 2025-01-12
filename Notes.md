@@ -37,4 +37,5 @@ Cables needed: micro USB to HDMI cable from pi to monitor, keyboard & mouse (USB
 
 ## Cloning Repository
 `git clone git@github.com:jillianmalherbe/strawberry-plant-lysimeter-capstone.git`
+
 Find above address by clicking Code -> SSH -> copy address
