@@ -39,3 +39,15 @@ Cables needed: micro USB to HDMI cable from pi to monitor, keyboard & mouse (USB
 `git clone git@github.com:jillianmalherbe/strawberry-plant-lysimeter-capstone.git`
 
 Find above address by clicking Code -> SSH -> copy address
+
+# Create New Virtual Environment
+```
+python -m venv <virtual-environment-name>
+#example: python -m venv venv
+```
+
+### Activate Virtual environment
+`. venv/bin/activate`
+
+### Deactivate Virtual environment
+`deactivate`
