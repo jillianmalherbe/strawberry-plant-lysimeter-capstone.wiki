@@ -56,5 +56,6 @@ python -m venv <virtual-environment-name>
 
 https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
 https://github.com/adafruit/Adafruit_CircuitPython_SCD30
+https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 
