@@ -55,4 +55,6 @@ python -m venv <virtual-environment-name>
 # Install Adafruit Libraries (used for the C02/temp/humidity sensor)
 
 https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
+https://github.com/adafruit/Adafruit_CircuitPython_SCD30
+
 
