@@ -58,4 +58,8 @@ https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuit
 https://github.com/adafruit/Adafruit_CircuitPython_SCD30
 https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
+source env/bin/activate
+pip3 install adafruit-circuitpython-scd30
+python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py
+
 
