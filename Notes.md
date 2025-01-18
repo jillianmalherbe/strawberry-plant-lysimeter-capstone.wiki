@@ -52,13 +52,26 @@ python -m venv <virtual-environment-name>
 ### Deactivate Virtual environment
 `deactivate`
 
-# Install Adafruit Libraries (used for the C02/temp/humidity sensor)
+# Install Adafruit Libraries (used for SCD30)
 
 https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
 https://github.com/adafruit/Adafruit_CircuitPython_SCD30
 https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
+## Update Pi and Python
+sudo apt-get update
+sudo apt-get -y upgrade
+sudo apt-get install python3-pip
+sudo apt install --upgrade python3-setuptools
+
+## Install Blinka and SCD30 Libraries
+
 source env/bin/activate
+
+pip3 install --upgrade adafruit-python-shell
+wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py
+sudo -E env PATH=$PATH python3 raspi-blinka.py
+
 pip3 install adafruit-circuitpython-scd30
 python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py
 
