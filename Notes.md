@@ -51,3 +51,8 @@ python -m venv <virtual-environment-name>
 
 ### Deactivate Virtual environment
 `deactivate`
+
+# Install Adafruit Libraries (used for the C02/temp/humidity sensor)
+
+https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi
+
