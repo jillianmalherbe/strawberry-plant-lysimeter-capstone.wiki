@@ -42,8 +42,8 @@ Find above address by clicking Code -> SSH -> copy address
 
 # Create New Virtual Environment
 ```
-python -m venv <virtual-environment-name>
-#example: python -m venv venv
+python3 -m venv <virtual-environment-name>
+#example: python3 -m venv venv
 ```
 
 ### Activate Virtual environment
