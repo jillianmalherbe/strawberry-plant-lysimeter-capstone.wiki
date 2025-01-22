@@ -81,4 +81,10 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 `python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
 
+# Install Adafruit Libraries (used for Substrate Sensor)
 
+## Install Seesaw Library
+
+`source env/bin/activate`
+
+`pip3 install adafruit-circuitpython-seesaw`
