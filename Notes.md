@@ -69,7 +69,7 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 ## Install Blinka and SCD30 Libraries
 
-`source env/bin/activate`
+`source venv/bin/activate`
 
 `pip3 install git+https://github.com/adafruit/Adafruit_Blinka.git`
 
