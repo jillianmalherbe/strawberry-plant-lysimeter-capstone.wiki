@@ -83,7 +83,8 @@ Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5:
 
 Comment out the dtparam=spi=on line and add dtoverlay=spi0-0cs:
 
-`#dtparam=spi=on` 
+`#dtparam=spi=on`
+
 `dtoverlay=spi0-0cs` 
 
 `python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
