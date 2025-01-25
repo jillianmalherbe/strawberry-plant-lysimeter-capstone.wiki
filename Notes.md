@@ -75,7 +75,7 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 `pip3 install adafruit-circuitpython-scd30`
 
-Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi:
+Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5:
 
 `cd /boot/firmware`
 
