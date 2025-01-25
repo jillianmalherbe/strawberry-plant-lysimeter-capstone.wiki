@@ -75,6 +75,12 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 `pip3 install adafruit-circuitpython-scd30`
 
+Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi:
+
+`cd /boot/firmware`
+
+'sudo nano config.txt`
+
 `python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
 
 # Install Adafruit Libraries (used for Substrate Sensor)
