@@ -71,11 +71,7 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 `source env/bin/activate`
 
-`pip3 install --upgrade adafruit-python-shell`
-
-`wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/raspi-blinka.py`
-
-`sudo -E env PATH=$PATH python3 raspi-blinka.py`
+`pip3 install git+https://github.com/adafruit/Adafruit_Blinka.git`
 
 `pip3 install adafruit-circuitpython-scd30`
 
