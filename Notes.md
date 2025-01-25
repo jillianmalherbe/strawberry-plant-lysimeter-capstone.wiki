@@ -87,6 +87,8 @@ Comment out the dtparam=spi=on line and add dtoverlay=spi0-0cs:
 
 `dtoverlay=spi0-0cs` 
 
+Then run the program.
+
 `python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
 
 # Install Adafruit Libraries (used for Substrate Sensor)
