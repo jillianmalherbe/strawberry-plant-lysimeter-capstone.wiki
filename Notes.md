@@ -81,6 +81,11 @@ Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5:
 
 `sudo nano config.txt` 
 
+Comment out the dtparam=spi=on line and add dtoverlay=spi0-0cs:
+
+#dtparam=spi=on
+dtoverlay=spi0-0cs
+
 `python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
 
 # Install Adafruit Libraries (used for Substrate Sensor)
