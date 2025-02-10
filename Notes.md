@@ -98,3 +98,49 @@ Then run the program.
 `source env/bin/activate`
 
 `pip3 install adafruit-circuitpython-seesaw`
+
+# Getting Access to the Amazon Web Services (AWS) Server from the Raspberry Pi
+
+### Install Required Packages
+```
+# activate vitural environment
+. venv/bin/activate
+
+# install required packages
+sudo apt update
+sudo apt install awscli -y
+pip install boto3
+```
+### Configure Credentials for AWS Server Access
+An access key for the AWS S3 "bucket" has already been created
+```
+aws configure
+# AWS Access Key ID (from your AWS IAM account): AKIAUBKFCQ3BFLTTH3EH
+# AWS Secret Access Key: lKe6ksh3qNrVVyhCgoMOMVdBwxSNBjzq/2DJuQF+
+# Default region name: us-east-1
+# Default output format: (leave blank)
+
+# Check if credentials are working
+aws s3 ls
+# Output should show bucket name "strawberry-lysimeter-data"
+```
+### Using Crontab
+Crontab is something that allows you to run scripts at specific times/intervals.
+
+File "upload.py" in the repository uploads a specific csv file to the AWS bucket "database".
+
+We want to use a crontab that runs this script every minute.
+
+```
+# Open Crontab (If it asks, in vim
+crontab -e
+
+# Add this line below the comments
+* * * * * cd /home/pig && /home/pig/venv/bin/python /home/pig/strawberry-plant-lysimeter-capstone/upload.py command arg
+
+```
+
+Check server to see if csv file in updated every minute.
+
+
+
