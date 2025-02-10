@@ -151,5 +151,14 @@ WHITE = SDA
 
 GREEN = SCL
 
+# I2C Sensor Addresses
+Soil moisture: 0x36
+Pressure: 0x76
+Lead IR: 0x44
+CO2: 0x61 
 
+
+Load: (Not I2C)
+SCK (GPIO 10)
+SDA (GPIO 9)
 
