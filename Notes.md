@@ -144,8 +144,11 @@ Check server to see if csv file in updated every minute.
 
 # Wire Convention
 BLACK = GND 
+
 RED = VCC 
+
 WHITE = SDA 
+
 GREEN = SCL
 
 
