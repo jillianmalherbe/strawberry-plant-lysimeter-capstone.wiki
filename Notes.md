@@ -140,7 +140,7 @@ crontab -e
 
 ```
 
-Check server to see if csv file in updated every minute.
+Check server to see if csv file is updated every minute.
 
 # Wire Convention
 BLACK = GND 
