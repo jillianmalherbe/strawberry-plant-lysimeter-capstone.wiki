@@ -168,3 +168,8 @@ SCK (GPIO 10)
 
 SDA (GPIO 9)
 
+# Troubleshooting Steps
+
+### 12V Power Supply
+If the valve isn't working, the first thing to check is if the blue LED on the power supply block is ON. If not, the cable might not be pushed in enough.
+
