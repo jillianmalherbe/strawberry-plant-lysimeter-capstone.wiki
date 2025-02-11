@@ -173,3 +173,7 @@ SDA (GPIO 9)
 ### 12V Power Supply
 If the valve isn't working, the first thing to check is if the blue LED on the power supply block is ON. If not, the cable might not be pushed in enough.
 
+# Testing Notes
+
+- PCB can successfully convert 12V to 5V. (TP1 = 12V, TP2 = GND, TP3 = 5V)
+- Need to test with Raspberry Pi
