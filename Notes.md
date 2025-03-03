@@ -180,7 +180,12 @@ If the valve isn't working, the first thing to check is if the blue LED on the p
 # # Warnings
 Successfully Powers on the raspberry pi with some warnings.
 
-# Low voltage warning: This is because raspberry pi likes 5.1/5.2 V but we have about 4.99 V
+# # Low voltage warning: This is because raspberry pi likes 5.1/5.2 V but we have about 4.99 V
+
+Change the buck converter to output this voltage for the next iteration.
+
+# # The power supply is not capable of supplying 5A warning
+
 To fix this change edit the config.txt file by doing the following:
 Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5
 
