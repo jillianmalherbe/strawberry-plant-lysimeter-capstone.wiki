@@ -173,7 +173,22 @@ SDA (GPIO 9)
 ### 12V Power Supply
 If the valve isn't working, the first thing to check is if the blue LED on the power supply block is ON. If not, the cable might not be pushed in enough.
 
-# Testing Notes
+# PCB Notes
 
-- PCB can successfully convert 12V to 5V. (TP1 = 12V, TP2 = GND, TP3 = 5V)
-- Need to test with Raspberry Pi
+* PCB can successfully convert 12V to 5V. (TP1 = 12V, TP2 = GND, TP3 = 5V)
+
+# # Warnings
+Successfully Powers on the raspberry pi with some warnings.
+
+# Low voltage warning: This is because raspberry pi likes 5.1/5.2 V but we have about 4.99 V
+To fix this change edit the config.txt file by doing the following:
+Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5
+
+`cd /boot/firmware`
+
+`sudo nano config.txt`
+
+Add this line into the file:
+
+`usb_max_current_enable=1`
+
