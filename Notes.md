@@ -77,6 +77,9 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5:
 
+If GPIO pin 23 an 24 is not working as an output, /boot/firmare/config.txt must be edited and the following line must be commented
+`dtoverlay_something'
+
 `cd /boot/firmware`
 
 `sudo nano config.txt` 
