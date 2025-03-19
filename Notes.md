@@ -58,14 +58,9 @@ https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuit
 https://github.com/adafruit/Adafruit_CircuitPython_SCD30
 https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
-## Update Pi and Python
-`sudo apt-get update`
-
-`sudo apt-get -y upgrade`
-
-`sudo apt-get install python3-pip`
-
-`sudo apt install --upgrade python3-setuptools`
+## Update Pi and Python to use RPi.GPIO
+`pip3 install rpi-lgpio`
+`pip3 install python3-rpi-lgpio`
 
 ## Install Blinka and SCD30 Libraries
 
@@ -77,9 +72,6 @@ https://learn.adafruit.com/adafruit-scd30/python-circuitpython
 
 Edit the config.txt library since Ri GPIO is not accepted with Raspberry Pi 5:
 
-If GPIO pin 23 an 24 is not working as an output, /boot/firmare/config.txt must be edited and the following line must be commented
-`dtoverlay_something'
-
 `cd /boot/firmware`
 
 `sudo nano config.txt` 
@@ -90,10 +82,6 @@ Comment out the dtparam=spi=on line and add dtoverlay=spi0-0cs:
 
 `dtoverlay=spi0-0cs` 
 
-Then run the program.
-
-`python3 /home/pig/strawberry-plant-lysimeter-capstone/CO2etal.py`
-
 # Install Adafruit Libraries (used for Substrate Sensor)
 
 ## Install Seesaw Library
@@ -101,6 +89,11 @@ Then run the program.
 `source env/bin/activate`
 
 `pip3 install adafruit-circuitpython-seesaw`
+
+## Error with GPIO pin 23 and 24
+If GPIO pin 23 an 24 is not working as an output, /boot/firmare/config.txt must be edited and the following line must be commented out:
+
+`dtoverlay_something'
 
 # Getting Access to the Amazon Web Services (AWS) Server from the Raspberry Pi
 
@@ -110,8 +103,6 @@ Then run the program.
 . venv/bin/activate
 
 # install required packages
-sudo apt update
-sudo apt install awscli -y
 pip install boto3
 ```
 ### Configure Credentials for AWS Server Access
