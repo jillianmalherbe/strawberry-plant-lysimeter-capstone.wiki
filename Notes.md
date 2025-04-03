@@ -1,13 +1,13 @@
 # Accessing Raspberry Pi 5 
 
-Username: pig
+Username: leaf
 
-Hostname: pig
+Hostname: leaf
 
-Password: pig
+Password: leaf
 
 ## SSH
-`ssh pig@pig`
+`ssh leaf@leaf`
 
 If not working: 
 -> Make sure your computer and the pi are on the same Wi-Fi network
@@ -90,6 +90,9 @@ Comment out the dtparam=spi=on line and add dtoverlay=spi0-0cs:
 
 `pip3 install adafruit-circuitpython-seesaw`
 
+# Install smbus for IR and Pressure Sensor
+'pip install smbus2'
+
 ## Error with GPIO pin 23 and 24
 If GPIO pin 23 an 24 is not working as an output, /boot/firmare/config.txt must be edited and the following line must be commented out:
 
@@ -104,6 +107,7 @@ If GPIO pin 23 an 24 is not working as an output, /boot/firmare/config.txt must 
 
 # install required packages
 pip install boto3
+
 ```
 ### Configure Credentials for AWS Server Access
 An access key for the AWS S3 "bucket" has already been created
